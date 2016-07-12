@@ -1,5 +1,3 @@
-# Welcome
-
 This repo contains a pre-configured ASP.NET Web API 2 project with the following libraries also configured into the workflow;
 
 * **[AutoFac](https://autofac.org/)** - Inversion of Control container
