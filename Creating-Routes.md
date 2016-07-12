@@ -2,7 +2,6 @@
 
 ## GET request (sync)
 ```
-#!csharp
 [HttpGet]
 public IHttpActionResult GetFoo()
 {
@@ -12,7 +11,6 @@ public IHttpActionResult GetFoo()
 
 ## GET request (async)
 ```
-#!csharp
 [HttpGet]
 public async Task<IHttpActionResult> GetFoo()
 {
