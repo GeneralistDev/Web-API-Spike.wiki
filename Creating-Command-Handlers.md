@@ -39,4 +39,4 @@ public IHttpActionResult Echo(TestCommandRequest request)
 }
 ```
 
-Web API will run your validation against the `request` object before this route is hit against the rule specified and return before the route is hit. If the `request` validates, then it will call the `Echo` method. The request is then dispatched synchronously with the mediator which will cause the command handler to be called. There is also a `SendAsync()` method on the mediator for longer running requests.
+Web API will run your validation against the `request` object before this route is hit against the rule specified and either return a BadRequest or continue on to the route. If the `request` validates, then it will call the `Echo` method. The request is then dispatched synchronously with the mediator which will cause the command handler to be called. There is also a `SendAsync()` method on the mediator for longer running requests.
